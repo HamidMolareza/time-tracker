@@ -1,0 +1,48 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TimeTracker.Domain", "src\\TimeTracker.Domain\\TimeTracker.Domain.csproj", "{63A7582E-976A-4A0A-A72A-689F746F6A2E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TimeTracker.Application", "src\\TimeTracker.Application\\TimeTracker.Application.csproj", "{CD5C6D3B-A368-4FC3-88D0-5D99E4B8DE4A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TimeTracker.Infrastructure", "src\\TimeTracker.Infrastructure\\TimeTracker.Infrastructure.csproj", "{C038A24E-1607-452E-9A5B-E1B791B5B66F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TimeTracker.Api", "src\\TimeTracker.Api\\TimeTracker.Api.csproj", "{0A72F65D-1E37-4F5B-BD94-52294C3A2A9C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TimeTracker.Domain.Tests", "tests\\TimeTracker.Domain.Tests\\TimeTracker.Domain.Tests.csproj", "{40C766F4-8166-4E2E-A8DB-A22BBEA6CDBF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TimeTracker.Api.Tests", "tests\\TimeTracker.Api.Tests\\TimeTracker.Api.Tests.csproj", "{8DD3C596-EEC9-42D9-9E0F-6B0E9E8D3D57}"
+EndProject
+Global
+  GlobalSection(SolutionConfigurationPlatforms) = preSolution
+    Debug|Any CPU = Debug|Any CPU
+    Release|Any CPU = Release|Any CPU
+  EndGlobalSection
+  GlobalSection(ProjectConfigurationPlatforms) = postSolution
+    {63A7582E-976A-4A0A-A72A-689F746F6A2E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+    {63A7582E-976A-4A0A-A72A-689F746F6A2E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+    {63A7582E-976A-4A0A-A72A-689F746F6A2E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+    {63A7582E-976A-4A0A-A72A-689F746F6A2E}.Release|Any CPU.Build.0 = Release|Any CPU
+    {CD5C6D3B-A368-4FC3-88D0-5D99E4B8DE4A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+    {CD5C6D3B-A368-4FC3-88D0-5D99E4B8DE4A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+    {CD5C6D3B-A368-4FC3-88D0-5D99E4B8DE4A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+    {CD5C6D3B-A368-4FC3-88D0-5D99E4B8DE4A}.Release|Any CPU.Build.0 = Release|Any CPU
+    {C038A24E-1607-452E-9A5B-E1B791B5B66F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+    {C038A24E-1607-452E-9A5B-E1B791B5B66F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+    {C038A24E-1607-452E-9A5B-E1B791B5B66F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+    {C038A24E-1607-452E-9A5B-E1B791B5B66F}.Release|Any CPU.Build.0 = Release|Any CPU
+    {0A72F65D-1E37-4F5B-BD94-52294C3A2A9C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+    {0A72F65D-1E37-4F5B-BD94-52294C3A2A9C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+    {0A72F65D-1E37-4F5B-BD94-52294C3A2A9C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+    {0A72F65D-1E37-4F5B-BD94-52294C3A2A9C}.Release|Any CPU.Build.0 = Release|Any CPU
+    {40C766F4-8166-4E2E-A8DB-A22BBEA6CDBF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+    {40C766F4-8166-4E2E-A8DB-A22BBEA6CDBF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+    {40C766F4-8166-4E2E-A8DB-A22BBEA6CDBF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+    {40C766F4-8166-4E2E-A8DB-A22BBEA6CDBF}.Release|Any CPU.Build.0 = Release|Any CPU
+    {8DD3C596-EEC9-42D9-9E0F-6B0E9E8D3D57}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+    {8DD3C596-EEC9-42D9-9E0F-6B0E9E8D3D57}.Debug|Any CPU.Build.0 = Debug|Any CPU
+    {8DD3C596-EEC9-42D9-9E0F-6B0E9E8D3D57}.Release|Any CPU.ActiveCfg = Release|Any CPU
+    {8DD3C596-EEC9-42D9-9E0F-6B0E9E8D3D57}.Release|Any CPU.Build.0 = Release|Any CPU
+  EndGlobalSection
+EndGlobal
